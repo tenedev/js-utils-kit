@@ -69,8 +69,8 @@ importers:
         specifier: ^9.1.7
         version: 9.1.7
       ignore:
-        specifier: ^7.0.13
-        version: 7.0.13
+        specifier: ^7.0.18
+        version: 7.0.18
       jiti:
         specifier: ^2.7.0
         version: 2.7.0
@@ -1919,6 +1919,7 @@ packages:
         integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==,
       }
     engines: { node: ^22.18.0 || >=24.0.0 }
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -2165,6 +2166,7 @@ packages:
         integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==,
       }
     engines: { node: 18 || 20 || >=22 }
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globby@11.1.0:
     resolution:
@@ -2247,10 +2249,10 @@ packages:
       }
     engines: { node: '>= 4' }
 
-  ignore@7.0.13:
+  ignore@7.0.18:
     resolution:
       {
-        integrity: sha512-2E8Q6rh+1RRSq/YdaGsNfXsEZy9FVqv6BSSrkmZJP7BnaoPnRfKL+YaofPvP+5rzdk144qSm6i4+hvPgUcbV4Q==,
+        integrity: sha512-bI/oTzsM5+A0ZoAToYlhqkGAsbmxf8P2umUxhZXW12h2OzBYmy5BqRITFzd7FIzbS7fK15X4t6JmyzXgzdel+g==,
       }
     engines: { node: '>= 4' }
 
@@ -4696,7 +4698,7 @@ snapshots:
 
   ignore@5.3.2: {}
 
-  ignore@7.0.13: {}
+  ignore@7.0.18: {}
 
   import-without-cache@0.4.0: {}
 
